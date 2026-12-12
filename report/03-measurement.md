@@ -119,6 +119,6 @@
 
 ### 2. Khai báo sử dụng AI của Hiệp (ghép vào cuối `report/decision-memo.md`)
 
-- **Công cụ thực dùng của Hiệp ở Day26:** Trợ lý AI **Antigravity** (thuộc nhóm `công cụ khác`, **không phải Claude Code** — phù hợp quy ước Day26 là ca quan sát trước thử nghiệm).
+- **Công cụ:** Antigravity.
 - **Đã dùng vào việc gì:** Rà lại tiêu chí Rubric D1–D3, kiểm cấu trúc bảng Nguồn đo / Khối B / Luật quyết định và rà soát tính nhất quán mã `W#`, `A#`, `M#` giữa các file nháp.
 - **Đã giữ, sửa gì và kiểm lại thế nào:** Giữ cấu trúc 4 chỉ số `M1`–`M4` (hiệu chỉnh `M1` sang cấp Workflow và thêm `M4` cấp Sản phẩm); tự sửa lỗi quy đổi ngưỡng `M1` từ `11/13` (`84,62%`) thành `12/13` (`92,31%`) sau đối chiếu với file 01; tự kiểm tra thử hai phía sát ngưỡng cho `M1`, `M2`, `M4`; lọc bỏ toàn bộ các ngày lab ngoài nhóm (`Day17`, `Day19`, `Day25 NhomFiveN`) khỏi baseline chính thức; giữ nguyên trạng thái `Chưa đo` cho mọi số liệu chưa có thực đo và chạy kiểm tra tự động không để sót ô trống hay dữ liệu định danh.
