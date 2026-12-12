@@ -1,6 +1,6 @@
 # Khu vực bài làm
 
-Repo đề chưa có bài giải. Người học tạo bài làm tại đây sau khi chọn tình huống và khóa phạm vi.
+[Dashboard Hành Động v2](dashboard-v2.md) · [Memo quyết định](decision-memo.md) · [Thành viên](../TEAM.md)
 
 | Tạo tệp | Nội dung cần tự viết |
 |---|---|
